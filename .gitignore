@@ -1,0 +1,9 @@
+# Ignore Python "cache" files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter "cache" files
+.ipynb_checkpoints/
+
+# Ignore VSCode settings
+.vscode/
